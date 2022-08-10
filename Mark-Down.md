@@ -1,4 +1,4 @@
-#  Mark Down link : [Tutorial](https://www.markdowntutorial.com)
+#  MarkDown link : [Tutorial](https://www.markdowntutorial.com)
 
 * [Italics and Bold](https://github.com/galeNight/wiki/wiki/Italics-and-Bold)
 * [Headers](https://github.com/galeNight/wiki/wiki/Headers)
