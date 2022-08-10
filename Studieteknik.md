@@ -1,3 +1,5 @@
+her er linkne til de forskælige opgaver jeg laver så klik på et link og komme ind på siden med det relevante opgaver
+
 ### Målpind link : [se målpind](https://github.com/galeNight/wiki/wiki/M%C3%A5lpind)
 ### MarkDown link : [se markdown](https://github.com/galeNight/wiki/wiki/Mark-Down)
 ### Softwareudviklingsmodeler link : [se Softwareudviklingsmodeler](https://github.com/galeNight/wiki/wiki/Softwareudviklingsmodeler)
