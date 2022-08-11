@@ -1,3 +1,5 @@
+# [Home](https://github.com/galeNight/wiki/wiki)
+
 her har vi fremlagt i klassen for læren og eleverne i gruppe jeg er i gruppe 1
 
 gruppe navn: gruppe 1
