@@ -1,3 +1,5 @@
+# [Home](https://github.com/galeNight/wiki/wiki)
+
 ### Lists
 
 ![leddon6 1](https://user-images.githubusercontent.com/97892095/183383676-0895cb7c-761e-47ec-a950-6a1cd68293cd.PNG)
