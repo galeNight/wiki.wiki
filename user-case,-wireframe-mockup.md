@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/galeNight/wiki/wiki)
 
 ### User case
 ![UseCase](https://user-images.githubusercontent.com/97892095/184096569-9e816d59-fe2c-4a30-9cf5-27bf51107d93.PNG)
