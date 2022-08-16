@@ -7,4 +7,4 @@ her er linkne til de forskælige opgaver jeg laver så klik på et link og komme
 ### Burndown chart link : [se my burnddown chart](https://github.com/users/galeNight/projects/1/views/1)
 ### Grades link : [Grades](https://github.com/galeNight/wiki/wiki/Grades)
 ### user case,wireframe og mockup link : [User case, Wireframe og Mockup](https://github.com/galeNight/wiki/wiki/user-case,-wireframe-mockup)
-### Programmering Link : [Programmering](https://github.com/galeNight/wiki/wiki/programmering)
+### Grundlægning programmering Link : [Grundlægning programmering](https://github.com/galeNight/wiki/wiki/programmering)
