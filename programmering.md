@@ -1,1 +1,1 @@
-# link til [Grprog2](https://github.com/galeNight/Grundl-ggendeprogrammering)
+### link til [Grprog2](https://github.com/galeNight/Grundl-ggendeprogrammering)
