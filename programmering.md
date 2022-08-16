@@ -1,2 +1,0 @@
-# udregning af procent
-
